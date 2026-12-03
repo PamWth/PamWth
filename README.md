@@ -156,4 +156,4 @@ int main(void)
 <br/>
 
 _Explore o perfil! ッ_ <br>
-<p align="center"> ʕつ•ᴥ•ʔつ </p>
+<p align="center"> (╭ರ_•́) </p>
