@@ -1,14 +1,27 @@
 # 👩🏻‍💻 Pamela Porto
 
-**`Instructor Electronics | Arduino | Hardware`**
+**`Instrutora de eletrônica | Arduino | Hardware`**
 
-My name is Pamela; I am 20 years old and from Rio de Janeiro.
-I am currently studying Computer Science at UNESA and working as a hardware instructor and IT technician at Microcamp.
-On my profile, you will find projects and content regarding:
-full-stack programming, Arduino, electronics, networking, administration and management, the Office suite—including LibreOffice—and graphic design.
+Meu nome é Pamela, tenho 21 anos. <br>
+Brasil- RJ. 🇧🇷
 
+<br>
 
-I also have a [YouTube](https://www.youtube.com/@iPamWth) channel—you might want to check it out!
+Atualmente, curso **Ciência da Computação** na UNESA e trabalho como instrutora de hardware e técnica de TI na Microcamp.<br>
+No meu perfil, você encontrará projetos e conteúdos sobre: 
+<br>
+- Programação full-stack;
+- Arduino;
+- Eletrônica;
+- Redes;
+- Administração;
+- Sistema Operacional;
+- Pacote Office e Libre Office;
+- Design gráfico.
+
+<br>
+
+Também tenho um canal no [YouTube](https://www.youtube.com/@iPamWth) - vale a pena dar uma olhada lá!
 
 <img 
   align="right" 
@@ -49,7 +62,7 @@ int main(void)
 
 ---
 
-## 🤖 **Programming Languages ​​and Others**
+## 🤖 **Linguagens de Programação**
 
 <img 
   align="left" 
@@ -142,16 +155,5 @@ int main(void)
 <br/>
 <br/>
 
-### 📊 Statistics and Technologies
-<table>
-  <tr>
-    <td align="center">
-      <strong>📈 GitHub PamWth statistics </strong><br>
-      <img src="https://github-readme-stats.vercel.app/api?username=PamWth&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" height="200">
-    </td>
-    <td align="center">
-      <strong>🧠 Technologies </strong><br>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PamWth&theme=tokyonight&layout=compact&custom_title=Tecnologias+utilizadas&langs_count=7" height="200">
-    </td>
-  </tr>
-</table>
+_Explore o perfil! ッ_ <br>
+<p align="center"> ʕつ•ᴥ•ʔつ </p>
